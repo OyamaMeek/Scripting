@@ -14,6 +14,6 @@
   - `test/{quota.test.mjs,display.test.mjs,live.mjs}`
   - `README.md`、`.gitignore`、`memory/*.md`、`docs/CHANGELOG.md`
 
-- **Git 提交** 待提交
+- **Git 提交** `900fa46 feat: 用 Mac 同步 AI 额度到 Scripting 小组件`
 
 ---
