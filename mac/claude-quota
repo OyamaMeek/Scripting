@@ -1,0 +1,2 @@
+#!/bin/zsh
+exec node "$HOME/Library/Application Support/AI Quota/main.mjs" claude "$@"

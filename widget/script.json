@@ -1,0 +1,14 @@
+{
+  "name": "AI Quota",
+  "localizedNames": { "zh": "AI 额度" },
+  "description": "查看 Mac 同步的 Codex、Antigravity 和 Claude 剩余额度及重置时间。",
+  "entry": "index.tsx",
+  "version": "1.0.0",
+  "icon": "gauge.with.dots.needle.67percent",
+  "color": "rgba(0, 122, 130, 1)",
+  "runInApp": false,
+  "permissions": ["fileSystem"],
+  "contributors": [],
+  "intentInputTypes": [],
+  "remoteResource": null
+}
