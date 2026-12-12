@@ -1,3 +1,5 @@
+import type { WidgetDisplaySize, WidgetFamily } from "scripting"
+
 export type Limit = { minutes: number, remaining: number, resetAt: number | null }
 export type Row = { name: string, at?: number, windows: Limit[], error?: string }
 type Snapshot = { updatedAt: number, rows: Row[] }
@@ -43,6 +45,20 @@ export function time(at: number, date = false) {
   const pad = (n: number) => String(n).padStart(2, "0")
   const prefix = date ? (d.getMonth() + 1) + "/" + d.getDate() + " " : ""
   return prefix + pad(d.getHours()) + ":" + pad(d.getMinutes())
+}
+
+export function widgetLayout(family: WidgetFamily, size: WidgetDisplaySize, rows: number) {
+  const small = family === "systemSmall"
+  const large = family === "systemLarge" || family === "systemExtraLarge"
+  const narrow = size.width < 330
+  const horizontal = small ? 10 : narrow ? 13 : 16
+  const vertical = small ? 10 : large ? 16 : size.height < 155 ? 9 : 12
+  const column = small ? 33 : large ? 68 : narrow ? 46 : 52
+  const gap = small ? 3 : narrow ? 10 : 16
+  const header = small ? 20 : large ? 32 : 24
+  const footer = small ? 18 : 0
+  const rowHeight = Math.floor((size.height - 2 * vertical - header - footer) / rows)
+  return { small, large, horizontal, vertical, column, gap, header, footer, rowHeight, meters: !small && rowHeight >= 24 }
 }
 
 export async function load(): Promise<Snapshot | string> {

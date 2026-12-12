@@ -17,3 +17,20 @@
 - **Git 提交** `900fa46 feat: 用 Mac 同步 AI 额度到 Scripting 小组件`
 
 ---
+
+## [2026-12-12 13:58] 调整 AI 额度小组件排版
+
+- **需求/问题描述**
+  > 改善用户截图中的文字贴边、数字列偏移和信息拥挤问题。
+
+- **实际实现的功能与改动**
+  - 按小组件尺寸设置内边距和行高，表头与数值共用居中列。中大号将同步时间移入标题行，增加服务图标和剩余进度条。
+  - 6 项测试、TypeScript 检查、真实快照读取、导入包和安装内容比对通过。iCloud 已确认上传 1.0.1，未验证新版实机渲染。
+
+- **涉及文件**
+  - `widget/{widget.tsx,data.ts,script.json}`、`AI Quota.scripting`、`test/display.test.mjs`
+  - `memory/{gotchas,plan,progress,verify}.md`、`docs/CHANGELOG.md`
+
+- **Git 提交** 待提交
+
+---
