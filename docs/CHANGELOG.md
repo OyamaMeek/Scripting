@@ -31,6 +31,6 @@
   - `widget/{widget.tsx,data.ts,script.json}`、`AI Quota.scripting`、`test/display.test.mjs`
   - `memory/{gotchas,plan,progress,verify}.md`、`docs/CHANGELOG.md`
 
-- **Git 提交** 待提交
+- **Git 提交** `702aed3 fix: 改善 AI 额度小组件的边距和数字列排版`
 
 ---
