@@ -44,6 +44,6 @@
   - launchctl 已查不到该服务，登录启动目录中已无对应配置，备份通过 plutil 检查。
 - **涉及文件**
   - `memory/progress.md`、`docs/CHANGELOG.md`
-- **Git 提交** 待提交
+- **Git 提交** `16be037 docs: 记录本机额度自动同步已停用`
 
 ---
